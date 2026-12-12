@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar compra | PharmaShop</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <h1><a href="index.html" style="color: inherit; text-decoration: none;">PharmaShop</a></h1>
+    <nav>
+        <a href="sucursales.html">Sucursales</a>
+        <a href="quejas.html">Quejas y sugerencias</a>
+    </nav>
+    <form action="#" method="get">
+        <input type="search" name="busqueda" placeholder="Buscar productos...">
+        <input type="submit" value="Buscar">
+    </form>
+</header>
+<main>
+    <h1 class="titulo-pagina">Datos de envío y pago</h1>
+    <p>Completa tu dirección de entrega y tus datos bancarios para continuar con tu pedido.</p>
+
+    <form class="formulario-compra" action="#" method="post">
+        <fieldset>
+            <legend>Dirección de entrega</legend>
+
+            <div class="campo-form">
+                <label for="nombre-completo">Nombre completo</label>
+                <input type="text" id="nombre-completo" name="nombre_completo" placeholder="Ej. Mariana López" required>
+            </div>
+
+            <div class="campo-form">
+                <label for="telefono">Teléfono de contacto</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. 346 123 4567" required>
+            </div>
+
+            <div class="campo-form">
+                <label for="calle-numero">Calle y número</label>
+                <input type="text" id="calle-numero" name="calle_numero" placeholder="Ej. Av. Hidalgo #120" required>
+            </div>
+
+            <div class="fila-doble">
+                <div class="campo-form">
+                    <label for="colonia">Colonia</label>
+                    <input type="text" id="colonia" name="colonia" placeholder="Ej. Centro" required>
+                </div>
+                <div class="campo-form">
+                    <label for="codigo-postal">Código postal</label>
+                    <input type="text" id="codigo-postal" name="codigo_postal" placeholder="Ej. 47200" required>
+                </div>
+            </div>
+
+            <div class="fila-doble">
+                <div class="campo-form">
+                    <label for="ciudad">Ciudad / Municipio</label>
+                    <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Teocaltiche" required>
+                </div>
+                <div class="campo-form">
+                    <label for="estado">Estado</label>
+                    <input type="text" id="estado" name="estado" placeholder="Ej. Jalisco" required>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos bancarios</legend>
+
+            <div class="campo-form">
+                <label for="tipo-tarjeta">Tipo de tarjeta</label>
+                <select id="tipo-tarjeta" name="tipo_tarjeta" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="debito">Tarjeta de débito</option>
+                    <option value="credito">Tarjeta de crédito</option>
+                </select>
+            </div>
+
+            <div class="campo-form">
+                <label for="titular-tarjeta">Nombre del titular en la tarjeta</label>
+                <input type="text" id="titular-tarjeta" name="titular_tarjeta" placeholder="Como aparece en la tarjeta" required>
+            </div>
+
+            <div class="campo-form">
+                <label for="numero-tarjeta">Número de tarjeta</label>
+                <input type="text" id="numero-tarjeta" name="numero_tarjeta" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000" required>
+            </div>
+
+            <div class="fila-doble">
+                <div class="campo-form">
+                    <label for="fecha-vencimiento">Fecha de vencimiento (MM/AA)</label>
+                    <input type="text" id="fecha-vencimiento" name="fecha_vencimiento" maxlength="5" placeholder="MM/AA" required>
+                </div>
+                <div class="campo-form">
+                    <label for="cvv">Código de seguridad (CVV)</label>
+                    <input type="password" id="cvv" name="cvv" inputmode="numeric" maxlength="4" placeholder="123" required>
+                </div>
+            </div>
+
+            <div class="campo-form">
+                <label for="banco-emisor">Banco / CLABE (opcional si pagas con tarjeta)</label>
+                <input type="text" id="banco-emisor" name="banco_emisor" placeholder="Ej. BBVA / 18 dígitos CLABE">
+            </div>
+        </fieldset>
+
+        <button type="submit">Confirmar compra</button>
+        <a href="index.html" class="btn-accion">Volver al inicio</a>
+    </form>
+</main>
+<footer>PharmaShop · Tu farmacia de confianza | <a href="privacidad.html" style="color: #397451; text-decoration: none;">Política de privacidad</a></footer>
+<script src="buscador.js" defer></script>
+</body>
+</html>
